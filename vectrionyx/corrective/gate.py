@@ -93,10 +93,12 @@ class CorrectiveGate:
                 disclaimer=None,
             )
 
-        scores = np.array([c.get("rerank_score", 0.0) for c in reranked_chunks])
-        mean_score = float(scores.mean())
-        min_score = float(scores.min())
-        max_score = float(scores.max())
+        top_n = min(3, len(reranked_chunks))
+        dense_scores  = np.array([c.get("dense_score",  0.0) for c in reranked_chunks[:top_n]])
+        rerank_scores = np.array([c.get("rerank_score", 0.0) for c in reranked_chunks[:top_n]])
+        
+        min_score = float(rerank_scores.min())
+        max_score = float(rerank_scores.max())
 
         # Effective signal: max across both dense cosine similarity and cross-encoder score
         # for the top-3 reranked chunks.

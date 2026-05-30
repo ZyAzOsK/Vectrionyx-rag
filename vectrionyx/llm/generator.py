@@ -14,12 +14,13 @@ and the user query, then constructs a grounded prompt.
 from __future__ import annotations
 
 import logging
-import os
 from dataclasses import dataclass
-from typing import Optional
+
+from google import genai
+from google.genai import types
 
 from config import settings
-from vectrionyx.corrective.gate import GateDecision, GateResult
+from vectrionyx.corrective.gate import GateResult
 
 logger = logging.getLogger(__name__)
 

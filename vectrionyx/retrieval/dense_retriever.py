@@ -9,8 +9,6 @@ from __future__ import annotations
 
 from typing import Optional
 
-import numpy as np
-
 from config import settings
 from vectrionyx.embeddings.chunker import TextChunk
 from vectrionyx.embeddings.encoder import get_encoder
