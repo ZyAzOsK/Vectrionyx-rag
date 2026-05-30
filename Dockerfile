@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 COPY pyproject.toml .
-RUN pip install --no-cache-dir -e ".[standard]" 2>/dev/null || pip install --no-cache-dir .
+RUN pip install --no-cache-dir -e ".[standard]" --extra-index-url https://download.pytorch.org/whl/cpu 2>/dev/null || pip install --no-cache-dir . --extra-index-url https://download.pytorch.org/whl/cpu
 
 COPY . .
 
