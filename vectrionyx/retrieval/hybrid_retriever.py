@@ -120,12 +120,18 @@ class HybridRetriever:
             else:
                 retriever_label = "sparse"
 
+            # Preserve the original dense cosine similarity score.
+            # The cross-encoder reranker overwrites "score" with its own signal, so we
+            # store the dense retrieval score separately for use in the corrective gate.
+            dense_score = dense_by_id[chunk_id][1].get("score", 0.0) if chunk_id in dense_by_id else 0.0
+
             fused.append({
                 **base_result,
                 "score": rrf_score,
                 "retriever": retriever_label,
                 "dense_rank": dense_rank,
                 "sparse_rank": sparse_rank,
+                "dense_score": dense_score,
             })
 
         fused.sort(key=lambda x: x["score"], reverse=True)

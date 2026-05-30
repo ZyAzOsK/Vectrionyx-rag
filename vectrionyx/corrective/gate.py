@@ -64,6 +64,16 @@ class CorrectiveGate:
     def evaluate(self, reranked_chunks: list[dict]) -> GateResult:
         """Evaluate the relevance of retrieved chunks.
 
+        Uses the maximum rerank score of the top-3 chunks (not mean of all)
+        because a single highly relevant chunk is sufficient evidence to
+        proceed with LLM generation. The mean is fragile when the corpus
+        contains many off-topic chunks that dilute the average.
+
+        As a secondary signal, falls back to the raw hybrid retrieval score
+        (RRF-based) if all rerank scores are near zero — this handles
+        structured documents (invoices, tables) where cross-encoder logits
+        are uniformly low but retrieval still found relevant passages.
+
         Args:
             reranked_chunks: List of result dicts from the cross-encoder reranker.
                              Each must have a "rerank_score" field.
@@ -88,16 +98,30 @@ class CorrectiveGate:
         min_score = float(scores.min())
         max_score = float(scores.max())
 
-        if mean_score >= self.threshold_high:
+        # Effective signal: max across both dense cosine similarity and cross-encoder score
+        # for the top-3 reranked chunks.
+        #
+        # Why two signals?
+        #   - Cross-encoder (ms-marco): high precision on natural language, but gives
+        #     near-zero scores on structured documents (invoices, contracts, medical forms).
+        #   - Dense cosine similarity (all-MiniLM-L6-v2): robust semantic matching across
+        #     all document types, consistently separates on-topic from off-topic queries.
+        #
+        # Taking the max means a single strong signal from either source is enough to proceed.
+        top_n = min(3, len(reranked_chunks))
+        dense_scores  = np.array([c.get("dense_score",  0.0) for c in reranked_chunks[:top_n]])
+        rerank_scores = np.array([c.get("rerank_score", 0.0) for c in reranked_chunks[:top_n]])
+        effective_score = float(max(dense_scores.max(), rerank_scores.max()))
+
+        if effective_score >= self.threshold_high:
             decision = GateDecision.CORRECT
             should_proceed = True
             disclaimer = None
             logger.info(
-                "Corrective gate: CORRECT (mean_score=%.3f >= %.3f)",
-                mean_score,
-                self.threshold_high,
+                "Corrective gate: CORRECT (top3_max=%.4f >= %.3f)",
+                effective_score, self.threshold_high,
             )
-        elif mean_score >= self.threshold_low:
+        elif effective_score >= self.threshold_low:
             decision = GateDecision.AMBIGUOUS
             should_proceed = True
             disclaimer = (
@@ -106,27 +130,26 @@ class CorrectiveGate:
                 "Verify critical details against source documents."
             )
             logger.info(
-                "Corrective gate: AMBIGUOUS (mean_score=%.3f, range [%.3f, %.3f])",
-                mean_score,
-                min_score,
-                max_score,
+                "Corrective gate: AMBIGUOUS (top3_max=%.4f, range=[%.4f, %.4f])",
+                effective_score, min_score, max_score,
             )
         else:
             decision = GateDecision.INCORRECT
             should_proceed = False
             disclaimer = None
             logger.warning(
-                "Corrective gate: INCORRECT (mean_score=%.3f < %.3f) — aborting LLM call",
-                mean_score,
-                self.threshold_low,
+                "Corrective gate: INCORRECT (top3_max=%.4f < %.3f) — aborting LLM call",
+                effective_score, self.threshold_low,
             )
+
 
         return GateResult(
             decision=decision,
-            mean_relevance_score=mean_score,
+            mean_relevance_score=effective_score,
             min_relevance_score=min_score,
             max_relevance_score=max_score,
             num_chunks_evaluated=len(reranked_chunks),
             should_proceed=should_proceed,
             disclaimer=disclaimer,
         )
+

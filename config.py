@@ -57,8 +57,9 @@ class Settings(BaseSettings):
     # ------------------------------------------------------------------ #
     # Corrective RAG gate thresholds (cross-encoder relevance scores)
     # ------------------------------------------------------------------ #
-    relevance_threshold_high: float = 0.7   # above this: context is reliable
-    relevance_threshold_low: float = 0.3    # below this: context is discarded
+    relevance_threshold_high: float = 0.40   # above this: context is reliable
+    relevance_threshold_low: float = 0.15    # below this: context is discarded
+
 
     # ------------------------------------------------------------------ #
     # Classifier

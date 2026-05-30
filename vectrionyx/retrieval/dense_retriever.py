@@ -133,9 +133,9 @@ class DenseRetriever:
             results["metadatas"][0],
             results["distances"][0],
         ):
-            # ChromaDB cosine distance: 0 = identical, 2 = opposite
-            # Convert to similarity score in [0, 1]
-            similarity = float(1.0 - distance / 2.0)
+            # ChromaDB cosine distance is 1 - cos_sim.
+            # Convert back to raw cosine similarity in [-1, 1]
+            similarity = float(1.0 - distance)
             output.append({
                 "chunk_id": chunk_id,
                 "text": text,

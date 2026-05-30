@@ -1,0 +1,131 @@
+QUARTERLY FINANCIAL REPORT
+NovaSystems Inc.
+Third Quarter 2024 (Q3 FY2024)
+For the Period Ended September 30, 2024
+
+CONFIDENTIAL — For Internal Use and Authorized Investors Only
+
+---
+
+EXECUTIVE SUMMARY
+
+NovaSystems Inc. delivered a strong third quarter with total revenue of $147.3M, representing
+a 31.2% year-over-year increase driven by accelerating enterprise software subscriptions
+and professional services expansion. Net income reached $18.6M, up 44.8% YoY, reflecting
+operating leverage as our fixed cost base scaled against faster revenue growth.
+
+Key highlights:
+  - ARR (Annual Recurring Revenue): $512M (+38% YoY)
+  - Net Revenue Retention: 118% (customers expanding spend year-over-year)
+  - Gross Margin: 72.4% (up from 68.1% in Q3 2023)
+  - Free Cash Flow: $24.1M (positive for the second consecutive quarter)
+  - Headcount: 1,847 employees (+312 YoY)
+
+---
+
+INCOME STATEMENT (in USD thousands)
+
+                                     Q3 2024        Q3 2023        YoY Change
+Revenue:
+  Software Subscriptions           $108,420         $79,810          +35.8%
+  Professional Services             $28,640         $22,190          +29.1%
+  Hardware & Other                  $10,240          $10,360           -1.2%
+  Total Revenue                    $147,300        $112,360          +31.1%
+
+Cost of Revenue:
+  Cost of Subscriptions             $18,430         $16,200          +13.8%
+  Cost of Services                  $22,180         $18,630          +19.1%
+  Total Cost of Revenue             $40,610         $34,830          +16.6%
+
+Gross Profit                       $106,690         $77,530          +37.6%
+Gross Margin                          72.4%           69.0%
+
+Operating Expenses:
+  Research & Development            $32,840         $26,150          +25.6%
+  Sales & Marketing                 $38,920         $32,400          +20.1%
+  General & Administrative          $13,650         $11,820          +15.5%
+  Total Operating Expenses          $85,410         $70,370          +21.4%
+
+Operating Income (EBIT)             $21,280          $7,160         +197.2%
+EBIT Margin                           14.5%            6.4%
+
+Interest Income, net                 $1,840           $890           +106.7%
+Income Before Tax                   $23,120          $8,050         +187.2%
+Income Tax Expense (21%)             $4,855          $1,691          +187.2%
+
+Net Income                          $18,265          $6,359         +187.4%
+Net Margin                            12.4%            5.7%
+
+Diluted Earnings Per Share            $0.87            $0.30          +190%
+Weighted Average Shares            21,018K         21,000K
+
+---
+
+BALANCE SHEET HIGHLIGHTS (as of September 30, 2024)
+
+Current Assets:
+  Cash and Cash Equivalents:       $182,400K
+  Accounts Receivable:              $41,820K
+  Prepaid Expenses:                  $8,940K
+  Total Current Assets:            $233,160K
+
+Non-Current Assets:
+  Property and Equipment, net:      $38,410K
+  Intangible Assets (net):          $92,800K
+  Goodwill:                        $145,200K
+  Total Assets:                    $509,570K
+
+Current Liabilities:
+  Accounts Payable:                 $12,640K
+  Deferred Revenue (current):       $98,420K
+  Accrued Liabilities:              $22,180K
+  Total Current Liabilities:       $133,240K
+
+Long-Term Debt:                     $75,000K
+Total Stockholders' Equity:        $218,140K
+
+---
+
+CASH FLOW SUMMARY
+
+Operating Cash Flow:                $28,340K
+Capital Expenditures:               -$4,240K
+Free Cash Flow:                     $24,100K
+Stock Repurchases:                  -$5,000K
+
+---
+
+SEGMENT PERFORMANCE
+
+Cloud Platform (72% of revenue):
+  Revenue: $106,260K (+38% YoY)
+  Gross Margin: 79.2%
+  Net New ARR: $42.1M
+
+On-Premise & Legacy (28% of revenue):
+  Revenue: $41,040K (+14% YoY)
+  Gross Margin: 56.3%
+
+---
+
+GUIDANCE — Q4 2024
+
+Revenue:                    $158M — $163M
+Operating Income:           $24M — $26M
+Diluted EPS:                $0.94 — $1.02
+Full-Year Revenue:          $561M — $566M (revised upward from $545M-$555M)
+
+---
+
+RISK FACTORS
+
+Key risks to our Q4 and full-year guidance include: elongated enterprise sales cycles in
+the current macroeconomic environment, foreign exchange headwinds (we derive 28% of
+revenue internationally), increased competition from hyperscaler bundled offerings, and
+potential increases in cloud infrastructure costs.
+
+---
+
+Chief Financial Officer: Margaret Lin
+Investor Relations: ir@novasystems.com | +1 (408) 771-4400
+Date Filed: October 28, 2024

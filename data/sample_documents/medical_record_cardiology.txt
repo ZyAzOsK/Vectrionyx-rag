@@ -1,0 +1,128 @@
+PATIENT MEDICAL RECORD — CONFIDENTIAL
+
+Medical Record Number: MRN-7841293
+Date of Visit: October 22, 2024
+Facility: Northside General Hospital — Cardiology Department
+Attending Physician: Dr. Rebecca A. Okafor, MD, FACC
+Resident Physician: Dr. Miguel Santos, MD
+
+---
+
+PATIENT INFORMATION:
+
+Name: James T. Harrington
+Date of Birth: March 14, 1968 (Age: 56)
+Gender: Male
+Insurance: BlueCross BlueShield PPO (Policy: BCB-44821-TX)
+Primary Care Physician: Dr. Linda Park, MD
+
+---
+
+CHIEF COMPLAINT:
+
+Patient presents with a 3-day history of intermittent chest tightness, exertional
+dyspnea on climbing one flight of stairs, and palpitations occurring 2-3 times daily.
+Denies fever, cough, or leg swelling.
+
+---
+
+HISTORY OF PRESENT ILLNESS:
+
+Mr. Harrington is a 56-year-old male with a known history of hypertension (diagnosed 2018)
+and hyperlipidemia (diagnosed 2021) who presents for evaluation of new-onset exertional
+chest tightness. Symptoms began approximately 72 hours ago. He describes the discomfort as
+a pressure-like sensation (7/10 intensity), radiating to the left shoulder, lasting 5-10
+minutes, and relieved by rest.
+
+He reports increasing fatigue over the past two weeks. No prior cardiac history. Last
+stress test in 2022 was negative. Family history significant for father: MI at age 62.
+
+---
+
+VITAL SIGNS:
+
+Blood Pressure: 148/92 mmHg (elevated)
+Heart Rate: 78 bpm (regular rhythm)
+Respiratory Rate: 16 breaths/min
+Temperature: 98.4°F (36.9°C)
+SpO2: 97% on room air
+Weight: 198 lbs (89.8 kg) | Height: 5'11" (180 cm) | BMI: 27.6
+
+---
+
+PHYSICAL EXAMINATION:
+
+General: Alert, oriented x3, mild distress due to anxiety. No acute respiratory distress.
+Cardiovascular: Regular rate and rhythm. No murmurs, rubs, or gallops. JVP not elevated.
+Peripheral pulses 2+ bilaterally. No lower extremity edema.
+Respiratory: Clear to auscultation bilaterally. No wheezing or crackles.
+Abdomen: Soft, non-tender, non-distended.
+
+---
+
+DIAGNOSTIC STUDIES:
+
+12-Lead ECG: Normal sinus rhythm, rate 78. No ST-segment elevation or depression.
+T-wave flattening noted in leads V4-V6 (new compared to 2022 ECG).
+
+Laboratory Results:
+  - Troponin I: 0.04 ng/mL (normal < 0.04) — borderline elevated
+  - BNP: 85 pg/mL (normal < 100)
+  - Complete Blood Count: WBC 7.2, Hgb 14.1, Plt 234 — all within normal limits
+  - Basic Metabolic Panel: Na 139, K 4.1, Cr 0.9, BUN 18 — normal
+  - Lipid Panel: Total Cholesterol 218, LDL 142, HDL 38, TG 190
+  - HbA1c: 5.9% (prediabetic range)
+
+Chest X-Ray: No cardiomegaly, pleural effusion, or pneumothorax. Mild vascular congestion.
+
+---
+
+ASSESSMENT AND DIAGNOSIS:
+
+Primary Diagnosis: Unstable Angina — ACS workup initiated (NSTEMI cannot be excluded)
+ICD-10: I20.0
+
+Secondary Diagnoses:
+  - Essential Hypertension (I10)
+  - Hyperlipidemia (E78.5)
+  - Prediabetes (R73.09)
+
+Risk Stratification: TIMI Score 3/7 (intermediate risk)
+
+---
+
+TREATMENT PLAN:
+
+Immediate:
+  1. Admit to Telemetry for continuous cardiac monitoring
+  2. Aspirin 325mg loading dose, then 81mg daily
+  3. Clopidogrel 300mg loading dose, then 75mg daily
+  4. Atorvastatin increased from 20mg to 40mg nightly
+  5. Metoprolol succinate 25mg daily (new)
+  6. Nitroglycerin 0.4mg sublingual PRN for chest pain
+
+Investigations Ordered:
+  1. Repeat troponin at 6 hours (serial)
+  2. Echocardiogram (transthoracic) — scheduled for tomorrow AM
+  3. Exercise stress test vs. coronary angiogram — decision pending echo results
+  4. Endocrinology referral for prediabetes management
+
+---
+
+ALLERGIES:
+
+Penicillin — anaphylaxis
+ACE Inhibitors — cough (documented 2020)
+
+---
+
+DISPOSITION:
+
+Patient admitted to 4C Cardiology Telemetry. Family notified. Patient counseled on
+importance of medication adherence, low-sodium diet, and smoking cessation (currently
+smokes 10 cigarettes/day for 30 years).
+
+Follow-up: Cardiology clinic in 2 weeks post-discharge.
+
+Signed: Dr. Rebecca A. Okafor, MD, FACC
+October 22, 2024 — 14:35

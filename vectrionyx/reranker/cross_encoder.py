@@ -12,9 +12,16 @@ Two-stage pipeline rationale:
 
 from __future__ import annotations
 
+import math
 from typing import Optional
 
 from config import settings
+
+
+def _sigmoid(x: float) -> float:
+    """Map unbounded logit to (0, 1) probability. Clamps extreme values to avoid overflow."""
+    x = max(-500.0, min(500.0, x))
+    return 1.0 / (1.0 + math.exp(-x))
 
 
 class CrossEncoderReranker:
@@ -24,6 +31,7 @@ class CrossEncoderReranker:
     transformer, returning a scalar relevance score. Pairs are then sorted
     by score and the top-k are returned.
     """
+
 
     def __init__(
         self,
@@ -80,8 +88,10 @@ class CrossEncoderReranker:
 
         scores = self._model.predict(pairs, show_progress_bar=False)
 
+        # ms-marco cross-encoders output unbounded logits.
+        # Apply sigmoid to map into (0, 1) so the corrective gate thresholds are meaningful.
         reranked = [
-            {**candidate, "rerank_score": float(score)}
+            {**candidate, "rerank_score": _sigmoid(float(score))}
             for candidate, score in zip(candidates, scores)
         ]
         reranked.sort(key=lambda x: x["rerank_score"], reverse=True)
