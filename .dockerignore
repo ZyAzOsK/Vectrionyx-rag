@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.git/
+.gitignore
+.env
+
+# Exclude local data and models since we mount them via volumes or want them clean
+models/
+chroma_db/
+data/
+
+# Notebooks and other stuff
+.ipynb_checkpoints/
