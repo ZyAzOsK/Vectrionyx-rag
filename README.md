@@ -90,11 +90,15 @@ uvicorn api.main:app --reload --port 8000
 streamlit run dashboard/app.py
 ```
 
-### 6. Or run everything with Docker
+### 6. Or run everything with Docker (Recommended)
+
+The Docker deployment is explicitly optimized for Intel Arc / CPU-only environments, utilizing lightweight PyTorch wheels for a rapid <4 min build.
 
 ```bash
-docker compose up
+docker-compose up --build
 ```
+
+> **Note on API Keys:** If you do not provide a `GEMINI_API_KEY` in your `.env` file (or if your key hits a rate limit), the pipeline will gracefully fall back to a **Mock LLM**. The mock generator will still run the entire retrieval, reranking, and corrective gate pipeline, allowing you to fully demonstrate the system's capabilities offline!
 
 ## API Endpoints
 
