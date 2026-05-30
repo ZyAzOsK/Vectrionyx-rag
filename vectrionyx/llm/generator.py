@@ -127,7 +127,7 @@ class LLMGenerator:
         estimated_tokens = len(prompt.split())
 
         if self._api_key:
-            return self._call_gemini(prompt, reranked_chunks, estimated_tokens, gate_result)
+            return self._call_gemini(query, prompt, reranked_chunks, estimated_tokens, gate_result)
         else:
             logger.warning(
                 "GEMINI_API_KEY not set — using mock LLM. "
@@ -141,6 +141,7 @@ class LLMGenerator:
 
     def _call_gemini(
         self,
+        query: str,
         prompt: str,
         chunks: list[dict],
         token_estimate: int,
@@ -169,7 +170,7 @@ class LLMGenerator:
         except Exception as exc:
             logger.error("Gemini API error: %s — falling back to mock", exc)
             return self._mock_response(
-                "Error calling Gemini API", chunks, token_estimate, gate_result
+                query, chunks, token_estimate, gate_result
             )
 
     # ------------------------------------------------------------------ #
