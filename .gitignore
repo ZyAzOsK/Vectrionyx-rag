@@ -42,6 +42,7 @@ htmlcov/
 # Model artifacts (generated at runtime, not committed)
 models/*.pkl
 models/*.joblib
+models/*.json
 
 # Vector database (generated at runtime)
 chroma_db/
