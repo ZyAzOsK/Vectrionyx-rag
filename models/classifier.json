@@ -1,0 +1,21 @@
+{
+  "training_date": "2026-05-30T20:09:05Z",
+  "samples_per_class": 300,
+  "test_accuracy": 1.0,
+  "best_cv_f1": 1.0,
+  "best_params": {
+    "clf__alpha": 0.0001,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "classes": [
+    "Financial Report",
+    "Invoice",
+    "Legal Contract",
+    "Medical Record",
+    "Technical Report"
+  ]
+}

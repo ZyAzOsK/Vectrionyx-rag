@@ -5,42 +5,28 @@ description = "Adaptive Corrective RAG engine with hybrid search, cross-encoder 
 readme = "README.md"
 requires-python = ">=3.10"
 
-[project.dependencies]
-# API framework
-fastapi = ">=0.111.0"
-uvicorn = { version = ">=0.29.0", extras = ["standard"] }
-python-multipart = ">=0.0.9"
-
-# ML core — PyTorch and HuggingFace
-torch = ">=2.3.0"
-sentence-transformers = ">=3.0.0"
-
-# scikit-learn stack
-scikit-learn = ">=1.5.0"
-numpy = ">=1.26.0"
-
-# Vector store
-chromadb = ">=0.5.0"
-
-# Sparse retrieval
-rank-bm25 = ">=0.2.2"
-
-# LLM integration
-google-genai = ">=1.0.0"
-
-# Utilities
-python-dotenv = ">=1.0.0"
-pydantic = ">=2.7.0"
-pydantic-settings = ">=2.3.0"
-tqdm = ">=4.66.0"
-joblib = ">=1.4.0"
-
-# Dashboard
-streamlit = ">=1.35.0"
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.29.0",
+    "python-multipart>=0.0.9",
+    "torch>=2.3.0",
+    "sentence-transformers>=3.0.0",
+    "scikit-learn>=1.5.0",
+    "numpy>=1.26.0",
+    "chromadb>=0.5.0",
+    "rank-bm25>=0.2.2",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.3.0",
+    "tqdm>=4.66.0",
+    "joblib>=1.4.0",
+    "streamlit>=1.35.0",
+]
 
 [build-system]
 requires = ["setuptools>=68.0"]
-build-backend = "setuptools.backends.legacy:build"
+build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
 where = ["."]
